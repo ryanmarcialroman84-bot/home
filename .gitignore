@@ -1,0 +1,13 @@
+# Other code worked on from here (each has its own git)
+repos/*
+!repos/.gitkeep
+
+# Temporary output
+.scratch/
+
+# Machine-specific Claude settings
+.claude/settings.local.json
+
+# OS / editor noise
+.DS_Store
+Thumbs.db
