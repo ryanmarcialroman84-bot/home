@@ -6,8 +6,8 @@
 interaction.
 
 **Approach:** when the source is only a vague description, have `/skillify` run the
-grilling skill (`mattpocock-skills:grilling`, available at home and at work) to pin down the
-skill before drafting. Or write my own grilling skill and call that instead.
+grilling skill (`grilling`, in skills/workflow) to pin down the
+skill before drafting.
 
-**For now:** run them one after another manually: `/mattpocock-skills:grilling`, then `/skillify`
+**For now:** run them one after another manually: `/grill-me`, then `/skillify`
 in the same chat.

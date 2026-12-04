@@ -1,18 +1,18 @@
 # workflow
 
-Skills for how I work with Claude: planning, interviewing, handoffs, writing skills,
-and switching between repos.
-
-| Skill | Source | Run by |
+| Skill | Run by | What it does |
 |---|---|---|
-| grilling | Matt Pocock | auto or /grilling |
-| grill-me | Matt Pocock | /grill-me |
-| grill-with-docs | Matt Pocock (also needs `domain-modeling` from his plugin) | /grill-with-docs |
-| handoff | Matt Pocock | /handoff |
-| writing-for-agents | Matt Pocock | auto or /writing-for-agents |
-| work-on | mine | auto or /work-on |
-| skillify | mine | /skillify |
-
-Matt Pocock's skills are copied from https://github.com/mattpocock/skills (plugin
-version 1.3.1) under the MIT license; see `LICENSE-mattpocock`. They are my copies now
-and may be edited. The `agents/openai.yaml` files are for Codex and aren't used by Claude Code.
+| grilling | auto or /grilling | Relentless interview to sharpen a plan or decision |
+| grill-me | /grill-me | Typed version of grilling |
+| grill-with-docs | /grill-with-docs | Grilling that also updates GLOSSARY.md and ADRs |
+| to-spec | /to-spec | Turn the conversation into a spec on the tracker |
+| to-tickets | /to-tickets | Break a plan/spec into tickets with blocking links |
+| wayfinder | /wayfinder | Plan work too big for one session as a map of tickets |
+| implement | /implement | Build from a spec or tickets |
+| implement-spec | /implement-spec | Build the result of /to-spec and /to-tickets |
+| prototype | auto | Throwaway prototype to answer a design question |
+| handoff | /handoff | Compact the conversation into a handoff doc |
+| to-questionnaire | /to-questionnaire | Turn an open decision into questions for someone else |
+| writing-for-agents | auto | Guidance for writing skills and CLAUDE.md |
+| work-on | auto or /work-on | (mine) Focus on one or more repos and load their context |
+| skillify | /skillify | (mine) Turn a working interaction into a skill |
