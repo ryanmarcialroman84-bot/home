@@ -24,3 +24,4 @@ machine (a one-time handoff), and adapted for work there.
 - When I say "capture this idea", write it to `ideas/`. When I say "note that", write to `notes/`.
 - Keep things portable: no secrets, and no machine-specific paths in committed files.
 - Prefer small, clear skills over big ones. Put detail in supporting files next to SKILL.md.
+- Use plain ASCII in skill files and CLAUDE.md (no smart quotes, ellipses or emoji); other characters can get garbled on Windows.
