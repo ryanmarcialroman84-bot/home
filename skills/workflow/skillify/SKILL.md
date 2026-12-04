@@ -16,7 +16,7 @@ The user wants to turn something into a skill. Extra input: $ARGUMENTS
 
 ## 2. Check for overlap
 
-List `.claude/skills/`. If an existing skill covers the same job, propose updating it
+List `skills/*/` (each bucket folder). If an existing skill covers the same job, propose updating it
 instead of making a new one.
 
 ## 3. Distill
@@ -55,8 +55,11 @@ Rules:
 ## 5. Confirm, then save
 
 Show the user the proposed name, the description and the full draft. Mention any
-judgement calls (model-invoked or not, what was left out). Save to
-`.claude/skills/<name>/SKILL.md` only after they approve or adjust it.
+judgement calls (model-invoked or not, what was left out). Also propose a bucket
+(an existing folder under `skills/`, or a new one). Save to
+`skills/<bucket>/<name>/SKILL.md` only after they approve or adjust it, add it to that
+bucket's README, then run
+`powershell -ExecutionPolicy Bypass -File scripts/install-skills.ps1` to link it.
 
 After saving, tell them that a new chat (or reloading the window) is needed for the
 `/` autocomplete to list it. Don't commit unless asked.

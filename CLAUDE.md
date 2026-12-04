@@ -9,7 +9,11 @@ machine (a one-time handoff), and adapted for work there.
 
 ## Where things go
 
-- `.claude/skills/<name>/SKILL.md`: finished skills. Folder name = skill name.
+- `skills/<bucket>/<name>/SKILL.md`: finished skills, grouped by bucket (e.g. `workflow`).
+  Folder name = skill name. Each bucket has a README listing its skills.
+  `.claude/skills/` only holds links to these, made by `scripts/install-skills.ps1`.
+  Never edit or create skills in `.claude/skills/` directly; after adding, renaming or
+  removing a skill, re-run the script.
 - `.claude/agents/`: subagent definitions.
 - `ideas/`: one markdown file per idea for a skill or tool. Rough is fine.
 - `experiments/`: throwaway attempts, one subfolder each. Promote what works into a skill.
