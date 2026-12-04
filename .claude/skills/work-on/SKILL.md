@@ -41,7 +41,7 @@ Then ask what to work on. Don't start changing anything yet.
 
 ## For the rest of the session
 
-Treat that repo as the target. Run commands from its root (`cd <path> && …` or `git -C <path>`).
+Treat that repo as the target. Run commands from its root (`cd <path> && <command>` or `git -C <path>`).
 Make code changes there, not in the home workspace, unless the user says otherwise.
 Always point Grep/Glob at the repo path: `repos/` is gitignored, so searches from the
 home root silently skip it. If the repo has its own `.claude/` folder, mention it: its
