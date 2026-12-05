@@ -10,3 +10,10 @@ My personal Claude Code workspace: skills, tools, notes and experiments.
 4. Clone any codebases you want to work on into `repos/`.
 
 See `CLAUDE.md` for how the workspace is organised.
+
+## New project
+
+`python scripts/new_project.py <name>` creates `repos/<name>`
+with git, a README, CLAUDE.md and setup-skills' defaults (local tracker, default labels),
+then asks whether to push to a private GitHub/GitLab repo. Add `--push github|gitlab|none`
+to skip the question.
