@@ -11,6 +11,6 @@ Source of truth for my skills: `skills/<bucket>/<name>/SKILL.md`.
 
 Most skills are copied from Matt Pocock's https://github.com/mattpocock/skills (plugin
 v1.3.1, MIT license, see `LICENSE-mattpocock`), some renamed. They're my copies now and
-may be edited. Not copied: teach, wait-what, retro, wizard, ask-matt.
+may be edited. Not copied: teach, wait-what, wizard, ask-matt.
 Renamed: setup-matt-pocock-skills -> setup-skills.
 The `agents/openai.yaml` files are for Codex and aren't used by Claude Code.

@@ -15,5 +15,6 @@
 | to-questionnaire | /to-questionnaire | Turn an open decision into questions for someone else |
 | writing-for-agents | auto | Guidance for writing skills and CLAUDE.md |
 | work-on | auto or /work-on | (mine) Focus on one or more repos and load their context |
+| retro | /retro | After a build: suggest environment fixes (checks, standards, CLAUDE.md), not code |
 | skillify | /skillify | (mine) Turn a working interaction into a skill |
 | new-project | /new-project | (mine) Ask for name and push choice, run scripts/new_project.py, offer to work on it |
